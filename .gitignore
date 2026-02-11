@@ -1,0 +1,10 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+Thumbs.db
+
+node_modules/
+
+# local scratch
+.env
